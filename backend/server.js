@@ -2,8 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const { Telegraf } = require('telegraf');
-const TronWeb = require('tronweb');
-
+const { TronWeb } = require('tronweb');
 const app = express();
 
 // ==========================================
